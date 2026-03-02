@@ -10,9 +10,9 @@ The Bachelor Hostel Management System (BHMS) is a web-based system designed to m
 
 ## Team Members
 1. Md Naimur Rahman Sant - 2022200000091  
-2. Md Naimur Rahman Sant - 2022200000091  
-3. Md Naimur Rahman Sant - 2022200000091  
-4. Md Naimur Rahman Sant - 2022200000091
+2. Md. Prithiby Tonim -  
+3. Istiack Amin Rohan -  
+4. Md. Zubayear Rahman - 
 
 ## Technologies (Planned)
 - HTML
