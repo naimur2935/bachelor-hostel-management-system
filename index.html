@@ -2,39 +2,136 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Bachelor Hostel Management System</title>
+    <title>BHMS - Bachelor Hostel Management System</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f5f7fb;
+            color: #333;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(135deg, #1f2937, #3b82f6);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* MAIN CONTAINER */
+        .container {
+            max-width: 1100px;
+            margin: -80px auto 50px;
+            padding: 20px;
+        }
+
+        /* CARD DESIGN */
+        .card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+            transition: 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h2 {
+            margin-bottom: 15px;
+            font-weight: 600;
+            color: #1f2937;
+        }
+
+        ul {
+            margin-top: 10px;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #1f2937;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width: 768px){
+            .hero h1{
+                font-size: 2rem;
+            }
+        }
+    </style>
 </head>
 <body>
 
-    <header>
-        <h1>Bachelor Hostel Management System (BHMS)</h1>
+    <section class="hero">
+        <h1>Bachelor Hostel Management System</h1>
         <p>Course: CSE 474.2</p>
-        <p>Course Title: Software Development and Project Management</p>
-    </header>
-
-    <section>
-        <h2>Project Overview</h2>
-        <p>
-            This system is designed to manage bachelor hostel operations including 
-            member management, meal tracking, bazar expenses, and monthly billing.
-        </p>
+        <p>Software Development and Project Management</p>
     </section>
 
-    <section>
-        <h2>System Roles</h2>
-        <ul>
-            <li><strong>Super Admin:</strong> Manages entire system and hostels</li>
-            <li><strong>Hostel Admin:</strong> Manages hostel operations</li>
-            <li><strong>Monthly Manager:</strong> Manages meal and bazar</li>
-        </ul>
-    </section>
+    <div class="container">
+
+        <div class="card">
+            <h2>Project Overview</h2>
+            <p>
+                The Bachelor Hostel Management System (BHMS) is a modern web-based 
+                solution designed to manage hostel members, meal tracking, bazar 
+                expenses, monthly billing, and administrative operations efficiently.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>System Roles</h2>
+            <ul>
+                <li><strong>Super Admin:</strong> Controls entire system and manages hostels</li>
+                <li><strong>Hostel Admin:</strong> Manages hostel members and operations</li>
+                <li><strong>Monthly Manager:</strong> Handles meal and bazar management</li>
+            </ul>
+        </div>
+
+    </div>
 
     <footer>
-        <p>© 2026 Bachelor Hostel Management System | Southeast University</p>
+        © 2026 Bachelor Hostel Management System | Southeast University
     </footer>
 
-    <script src="js/script.js"></script>
 </body>
 </html>
