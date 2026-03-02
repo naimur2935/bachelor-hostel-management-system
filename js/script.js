@@ -1,0 +1,1 @@
+console.log("Bachelor Hostel Management System Initialized");
